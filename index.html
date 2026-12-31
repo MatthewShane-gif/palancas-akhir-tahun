@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PALANCAS - Your Little Mailbox</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Bagian Header -->
+    <header>
+        <h2>HAPPY NEW YEARRR!!!.</h2>
+        <p>I Have A Little Something For You 💌</p>
+    </header>
+
+    <!-- Bagian Utama Website -->
+    <main>
+
+        <section class="mailbox">
+
+            <div class="icon">
+                📬
+            </div>
+
+            <p class="subtitle">
+                PALANCAS YEAR END CELEBRATION
+            </p>
+
+            <h1>
+                PALANCAS AKHIR TAHUN
+            </h1>
+
+            <p class="description">
+                Aku ada beberapa message buat kamuu.
+                Masukkin nama dan kode akses untuk membuka
+                surat spesialmu!
+            </p>
+
+            <!-- Form Login Anggota -->
+            <form id="mailboxForm">
+
+                <label for="nama">
+                    YOUR NAME
+                </label>
+
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama kamu..."
+                    required
+                >
+
+                <label for="kode">
+                    ACCESS CODE
+                </label>
+
+                <input
+                    type="password"
+                    id="kode"
+                    placeholder="Masukkan kode akses..."
+                    required
+                >
+
+                <button type="submit">
+                    Open My Mailbox ✨
+                </button>
+
+                </form>
+
+            <!-- TEMPAT SURAT PRIBADI -->
+          
+<section id="surat" hidden>
+
+    <div class="surat-icon">💌</div>
+
+    <h2 id="judulSurat">
+        Hello!
+    </h2>
+
+    <p id="isiSurat">
+        Pesan pribadi akan muncul di sini.
+    </p>
+
+    <button type="button" id="tutupSurat">
+        Close My Letter 💜
+    </button>
+
+</section>
+
+
+            <p class="footer-text">
+                Made with 💜 by PALANCAS
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
